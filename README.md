@@ -29,8 +29,8 @@
 </p>
 
 <p align="center">
-  <a href="https://fahad-musa-portfolio.netlify.app" title="Portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-fahad--musa--portfolio.netlify.app-06466B?style=for-the-badge&logo=netlify&logoColor=white&labelColor=1A1A1A" />
+  <a href="https://fahadmusa-dev.vercel.app" title="Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-fahadmusa--dev.vercel.app-06466B?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1A1A1A" />
   </a>
   <a href="https://www.linkedin.com/in/fahad-musa-ba30ab355" title="LinkedIn">
     <img src="https://img.shields.io/badge/LinkedIn-fahad--musa-06466B?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A1A1A" />
@@ -154,8 +154,8 @@ I like building things that actually get finished and work end to end, not half-
 ---
 
 <p align="center">
-  <a href="https://fahad-musa-portfolio.netlify.app">
-    <img src="https://img.shields.io/badge/Explore_my_portfolio_→-fahad--musa--portfolio.netlify.app-06466B?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0d1117" alt="Visit portfolio" />
+  <a href="https://fahadmusa-dev.vercel.app">
+    <img src="https://img.shields.io/badge/Explore_my_portfolio_→-fahadmusa--dev.vercel.app-06466B?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Visit portfolio" />
   </a>
 </p>
 
