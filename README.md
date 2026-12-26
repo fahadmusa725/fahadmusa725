@@ -48,7 +48,7 @@
 
 ## About Me
 
-Full stack developer from Pakistan, mainly working in the **MERN stack** (MongoDB, Express, React, Node.js), with PHP/MySQL and Laravel in the mix when a project calls for it.
+Full stack developer from Karachi, Pakistan and a Software Engineering student at Aptech. I mainly work with the **MERN stack** (MongoDB, Express, React, Node.js) and **Next.js with TypeScript**, with PHP/MySQL and Laravel when a project calls for it.
 
 I like building things that actually get finished and work end to end, not half-done demos. Most of what's below are real projects, not tutorial clones.
 
