@@ -16,7 +16,9 @@ no scope/rate-limit risk from a PAT or GITHUB_TOKEN either.
 import json
 import os
 import re
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
@@ -44,18 +46,33 @@ STYLE = {
 }
 
 
+RETRY_DELAYS = (5, 15)
+
+
 def http_get(url):
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (compatible; streak-stats-generator/1.0)",
-        },
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return resp.read().decode("utf-8")
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"GET {url} -> HTTP {e.code}: {e.read().decode(errors='replace')}") from e
+    headers = {
+        "User-Agent": "Mozilla/5.0 (compatible; streak-stats-generator/1.0)",
+    }
+    token = os.environ.get("GITHUB_TOKEN")
+    if token and urllib.parse.urlparse(url).hostname == "api.github.com":
+        headers["Authorization"] = f"Bearer {token}"
+
+    req = urllib.request.Request(url, headers=headers)
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return resp.read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            body = e.read().decode(errors="replace")
+            if e.code in (403, 429) and attempt < len(RETRY_DELAYS):
+                time.sleep(RETRY_DELAYS[attempt])
+                continue
+            raise RuntimeError(f"GET {url} -> HTTP {e.code}: {body}") from e
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            if attempt < len(RETRY_DELAYS):
+                time.sleep(RETRY_DELAYS[attempt])
+                continue
+            raise RuntimeError(f"GET {url} -> {e}") from e
 
 
 def fetch_account_created(login):
