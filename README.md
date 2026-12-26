@@ -84,6 +84,14 @@ I like building things that actually get finished and work end to end, not half-
     <img width="400" src="https://socialify.git.ci/fahadmusa725/CodeAlpha_Vibely/image?custom_description=MERN%20social%20media%20app%20-%20React%2C%20Node.js%2C%20Express%2C%20MongoDB&description=1&font=Source%20Code%20Pro&language=1&name=1&owner=1&pattern=Solid&theme=Dark" alt="Vibely" />
   </a>
 </p>
+<p align="center">
+  <a href="https://github.com/fahadmusa725/do-you-really-know-me">
+    <img width="400" src="https://socialify.git.ci/fahadmusa725/do-you-really-know-me/image?custom_description=Friendship%20quiz%20web%20app%20-%20Next.js%2C%20Payload%20CMS%2C%20MongoDB&description=1&font=Source%20Code%20Pro&language=1&name=1&owner=1&pattern=Solid&theme=Dark" alt="Do You Really Know Me" />
+  </a>
+  <a href="https://github.com/fahadmusa725/Tervix">
+    <img width="400" src="https://socialify.git.ci/fahadmusa725/Tervix/image?custom_description=Multi-tenant%20real%20estate%20CRM%20-%20Next.js%2C%20TypeScript%2C%20MongoDB&description=1&font=Source%20Code%20Pro&language=1&name=1&owner=1&pattern=Solid&theme=Dark" alt="Tervix" />
+  </a>
+</p>
 
 **CareFlow HMS**: a multi-tenant hospital management system. Handles patients, appointments, wards, lab, pharmacy and billing, with each hospital's data fully isolated from the others.
 
@@ -92,6 +100,10 @@ I like building things that actually get finished and work end to end, not half-
 **ProjectFlow**: a Trello-style project management tool built with Next.js, TypeScript and MongoDB. Boards with drag and drop, tasks with labels and priorities, comments, real-time sync with Ably, notifications and a project dashboard.
 
 **Vibely**: a MERN social media app with posts, stories, following and profiles.
+
+**Do You Really Know Me**: a friendship quiz app where friends test how well they know me. 15 random questions scored on the server, a leaderboard and an admin panel to manage questions.
+
+**Tervix**: a multi-tenant CRM for real estate agencies in Pakistan. Leads board, property inventory with suggested matches, reminders, a public inquiry form and CSV import, with each agency's data kept separate.
 
 ---
 
@@ -134,8 +146,8 @@ I like building things that actually get finished and work end to end, not half-
 
 - Learning **Dart** and **Flutter** to start building mobile apps
 - Getting better at backend architecture and database design
-- Shipped **CareFlow HMS** and **DineFlow POS**, both multi-tenant SaaS products
-- Also built **ProjectFlow**, **Strideon** and **Vibely**, full stack web apps
+- Shipped **CareFlow HMS**, **DineFlow POS** and **Tervix**, all multi-tenant SaaS products
+- Also built **ProjectFlow**, **Strideon**, **Vibely** and **Do You Really Know Me**, full stack web apps
 
 ---
 
